@@ -1,0 +1,7 @@
+build-pages.mjs
+serve.mjs
+README.md
+.claude/
+.env*
+.vercel/
+.gitignore

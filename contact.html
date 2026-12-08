@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>Contact | La CLEFS, vallée du Gier</title>
+  <meta name="description" content="Contactez la CLEFS : devis gratuit, demande d'aide, bénévolat ou partenariat dans la vallée du Gier. Réponse sous 48 h ouvrées."/>
+  <meta name="theme-color" content="#46A04A"/>
+  <link rel="icon" href="images/logo.jpg"/>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="assets/style.css"/>
+  <script src="assets/script.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#contenu">Aller au contenu</a>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="index.html"><img src="images/logo.jpg" alt="" width="98" height="46"/><span>La CLEFS</span></a>
+    <nav class="menu" aria-label="Navigation principale">
+      <a href="services.html">Nos services</a>
+      <a href="association.html">Qui sommes-nous</a>
+      <a href="rejoindre.html">Nous rejoindre</a>
+      <a href="contact.html" aria-current="page">Contact</a>
+    </nav>
+    <a class="btn btn--sun" href="tel:+33679149340">06 79 14 93 40</a>
+    <button class="burger" id="burger" aria-expanded="false" aria-controls="drawer">Menu</button>
+  </div>
+</header>
+<div class="drawer" id="drawer">
+  <nav aria-label="Navigation mobile">
+    <a href="services.html">Nos services</a>
+    <a href="association.html">Qui sommes-nous</a>
+    <a href="rejoindre.html">Nous rejoindre</a>
+    <a href="contact.html" aria-current="page">Contact</a>
+  </nav>
+  <a class="btn" href="#contact">Demander un devis gratuit</a>
+</div>
+
+<main id="contenu">
+
+<section class="page-head" style="--bg:var(--peach)">
+  <div class="wrap">
+    <nav class="crumbs" aria-label="Fil d'Ariane"><a href="index.html">Accueil</a><span aria-hidden="true">›</span><span aria-current="page">Contact</span></nav>
+    <h1>Contact</h1>
+    <p class="lead">Un devis, une demande d'aide, une question ? Écrivez-nous ou appelez-nous : on vous répond sous 48 heures ouvrées.</p>
+  </div>
+  <span class="page-em" aria-hidden="true">📞</span>
+</section>
+<svg class="wave" viewBox="0 0 1440 70" preserveAspectRatio="none" aria-hidden="true" style="color:var(--cloud)"><path d="M0 40 C 240 0 480 70 720 40 S 1200 0 1440 36 V70 H0Z" fill="currentColor"/></svg>
+
+<section class="sec sec--cloud" id="contact">
+  <div class="wrap contact">
+    <div>
+      <h2>On attend de vos nouvelles&nbsp;!</h2>
+      <p class="lead">Racontez-nous votre besoin, on vous répond sous 48 heures ouvrées. Pour un devis rapide, précisez votre commune, le volume et vos dates.</p>
+      <div class="cards">
+        <a href="tel:+33679149340"><span class="em" style="background:var(--peach)" aria-hidden="true">📞</span><span><small>Par téléphone</small><b>06 79 14 93 40</b></span></a>
+        <a href="mailto:contact@association-laclefs.fr"><span class="em" style="background:var(--mint)" aria-hidden="true">✉️</span><span><small>Par e-mail</small><b>contact@association-laclefs.fr</b></span></a>
+        <div><span class="em" style="background:var(--blush)" aria-hidden="true">📍</span><span><small>Où on intervient</small><b>Vallée du Gier (Loire)</b></span></div>
+      </div>
+    </div>
+
+    <div class="form">
+      <h3>Envoyez-nous un message</h3>
+      <p>Les champs avec une étoile (*) sont obligatoires.</p>
+      <div class="choice" role="group" aria-label="Je vous écris pour">
+        <button type="button" data-objet="devis" aria-pressed="false">Un devis</button>
+        <button type="button" data-objet="aide" aria-pressed="false">Une aide</button>
+        <button type="button" data-objet="benevole" aria-pressed="false">Être bénévole</button>
+        <button type="button" data-objet="partenariat" aria-pressed="false">Un partenariat</button>
+      </div>
+      <form id="contactForm" novalidate>
+        <div class="row">
+          <div class="field"><label for="firstName">Prénom *</label><input id="firstName" name="firstName" required autocomplete="given-name"/></div>
+          <div class="field"><label for="lastName">Nom *</label><input id="lastName" name="lastName" required autocomplete="family-name"/></div>
+        </div>
+        <div class="row">
+          <div class="field"><label for="email">E-mail *</label><input type="email" id="email" name="email" required autocomplete="email"/></div>
+          <div class="field"><label for="phone">Téléphone</label><input type="tel" id="phone" name="phone" autocomplete="tel"/></div>
+        </div>
+        <div class="field">
+          <label for="subject">Je vous écris pour *</label>
+          <select id="subject" name="objet" required>
+            <option value="" disabled selected>Choisissez…</option>
+            <option value="devis">Une demande de devis</option>
+            <option value="aide">Une demande d'aide</option>
+            <option value="benevole">Devenir bénévole</option>
+            <option value="partenariat">Un partenariat</option>
+            <option value="don">Faire un don</option>
+            <option value="autre">Autre chose</option>
+          </select>
+        </div>
+        <div class="row">
+          <div class="field" data-show-for="devis" hidden>
+            <label for="service">Service *</label>
+            <select id="service" name="service">
+              <option value="" disabled selected>Choisissez…</option>
+              <option value="Débarras">Débarras</option>
+              <option value="Déménagement">Déménagement</option>
+              <option value="Nettoyage">Ménage et remise en état</option>
+              <option value="Petits travaux">Petits travaux</option>
+              <option value="Plusieurs services">Plusieurs services</option>
+            </select>
+          </div>
+          <div class="field" data-show-for="devis aide" hidden>
+            <label for="commune">Commune *</label>
+            <input id="commune" name="commune" autocomplete="address-level2"/>
+            <p class="hint">Nous intervenons dans la vallée du Gier.</p>
+          </div>
+        </div>
+        <div class="field"><label for="message">Votre message *</label><textarea id="message" name="message" required></textarea></div>
+        <div class="field consent">
+          <input type="checkbox" id="consent" name="consentement" value="oui" required/>
+          <label for="consent">J'accepte que mes données servent uniquement à traiter ma demande (<a href="confidentialite.html">confidentialité</a>). *</label>
+        </div>
+        <input type="checkbox" name="botcheck" class="honeypot" tabindex="-1" autocomplete="off" aria-hidden="true"/>
+        <div class="form-error" id="formError" role="alert" hidden><p><strong>Votre message n'est pas parti.</strong> Vérifiez votre connexion et réessayez, ou appelez-nous au <a href="tel:+33679149340">06 79 14 93 40</a>.</p></div>
+        <button type="submit" class="btn form-submit">Envoyer mon message</button>
+      </form>
+      <div class="success" id="formSuccess" role="status">
+        <span class="em" aria-hidden="true">🎉</span>
+        <h3>Message envoyé, merci&nbsp;!</h3>
+        <p>On vous répond sous 48 heures ouvrées. Pour une urgence, appelez le <a href="tel:+33679149340">06 79 14 93 40</a>.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="questions">
+  <div class="wrap">
+    <div class="sec-head center"><h2>Vos questions</h2></div>
+    <div class="faq">
+      <details><summary>Combien ça coûte&nbsp;?</summary><p>Ça dépend du volume, de l'accès et du type de travaux. C'est pour ça qu'on vous fait toujours un devis gratuit et sans engagement avant de commencer.</p></details>
+      <details><summary>J'ai peu de moyens, est-ce que vous pouvez m'aider&nbsp;?</summary><p>Oui, c'est même notre raison d'être. Faites une demande d'aide en nous expliquant votre situation : on l'étudie avec attention et en toute confidentialité.</p></details>
+      <details><summary>Que deviennent mes objets&nbsp;?</summary><p>Tout ce qui est en bon état est donné à des ressourceries, des associations ou des familles. Le reste part dans les filières de recyclage adaptées.</p></details>
+      <details><summary>Vous travaillez aussi pour les professionnels&nbsp;?</summary><p>Bien sûr : débarras de bureaux, ménage de locaux et de parties communes, petits aménagements. Les bailleurs et collectivités peuvent aussi devenir partenaires.</p></details>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <svg class="wave" viewBox="0 0 1440 70" preserveAspectRatio="none" aria-hidden="true"><path d="M0 36 C 300 70 520 0 760 30 S 1220 70 1440 30 V70 H0Z" fill="#1B3A5C"/></svg>
+  <div class="wrap">
+    <div class="grid">
+      <div>
+        <a class="brand" href="index.html"><img src="images/logo.jpg" alt="" width="98" height="46"/><span>La CLEFS</span></a>
+        <p>Conciergerie Locale d'Entraide et de Facilitation Solidaire. Association loi 1901, avec le cœur dans la vallée du Gier.</p>
+      </div>
+      <ul>
+        <li><a href="services.html">Nos services</a></li>
+        <li><a href="association.html">Qui sommes-nous</a></li>
+        <li><a href="rejoindre.html">Nous rejoindre</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <ul>
+        <li><a href="debarras.html">Débarras</a></li>
+        <li><a href="demenagement.html">Déménagement</a></li>
+        <li><a href="menage.html">Ménage &amp; remise en état</a></li>
+        <li><a href="petits-travaux.html">Petits travaux</a></li>
+      </ul>
+      <ul>
+        <li><a href="tel:+33679149340">06 79 14 93 40</a></li>
+        <li><a href="mailto:contact@association-laclefs.fr">contact@association-laclefs.fr</a></li>
+        <li><a href="mentions-legales.html">Mentions légales</a></li>
+        <li><a href="confidentialite.html">Confidentialité</a></li>
+      </ul>
+    </div>
+    <div class="foot-bottom"><span>© 2026 Association La CLEFS</span><span>Fait avec ♥ dans la vallée du Gier</span></div>
+  </div>
+</footer>
+
+<div class="callbar"><a class="btn btn--light" href="tel:+33679149340">Appeler</a><a class="btn" href="#contact">Devis gratuit</a></div>
+</body>
+</html>
