@@ -1,6 +1,6 @@
 # Site CLEFS — v6 « chaleureux et humain »
 
-Rien n'est versionné ni publié : ce dossier reste en local.
+Dépôt séparé : github.com/kamelb42000/site-clefs_v6 — projet Vercel séparé : site-clefs-v6.
 
 ## Lancer
 ```bash
